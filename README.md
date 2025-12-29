@@ -1,1 +1,1 @@
-# handpainted-sarees-by-sayali
+# Handpainted sarees by sayali
